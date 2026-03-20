@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"import pygame; import numpy; import PIL; print\\(''OK''\\)\")",
+      "Bash(py -3.11 -c \"import pygame; import numpy; import PIL; print\\(''All imports OK''\\)\")",
+      "Bash(py -3.11 texture_gen.py)",
+      "Bash(py -3.11 -c \":*)"
+    ]
+  }
+}
